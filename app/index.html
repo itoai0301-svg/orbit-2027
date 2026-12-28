@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Orbit • 2027 Vision Board</title>
+<link rel=stylesheet href="style.css">
+<header><strong><i data-lucide=orbit></i>Orbit</strong>
+<nav><button onclick="goHome()"><i data-lucide=orbit></i>Universe</button><button onclick="missions()"><i data-lucide=target></i>Missions</button><button onclick="insights()"><i data-lucide=chart-no-axes-column></i>Insights</button></nav>
+<aside><button id=motion aria-label="Toggle animation" onclick="toggleMotion()"></button><button aria-label=Settings onclick="settings()"><i data-lucide=settings></i></button><button class=avatar onclick="settings()">S</button></aside></header>
+<main>
+<section><div><small>✦ &nbsp; 2027 VISION BOARD</small><h1>My Universe</h1></div>
+<div class=actions><button class=primary onclick="logDay()"><i data-lucide=plus></i>Log day</button><button id=dateBtn onclick="calendar()"></button></div></section>
+<div id=space>
+<svg id=paths viewBox="0 0 1000 500" preserveAspectRatio=none></svg>
+<div id=worlds></div>
+</div>
+<button id=album onclick="gallery()"><i data-lucide=images></i>My board</button>
+<div class=tools><button aria-label="Zoom in" onclick="zoom(.15)">+</button><button aria-label="Zoom out" onclick="zoom(-.15)">−</button><button aria-label="Reset view" onclick="zoom(0)"><i data-lucide=scan></i></button></div>
+</main>
+<footer><div class=line><b><i data-lucide=sparkles></i>Year in stars</b><span id=count></span><button onclick="calendar()">View calendar <i data-lucide=arrow-up-right></i></button></div><div id=days></div><div id=months></div></footer>
+<dialog id=panel></dialog>
+<script src=icons.js></script><script src=birthdays.js></script><script src=portraits.js></script><script src=main.js></script>
+</html>

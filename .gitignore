@@ -1,0 +1,7 @@
+node_modules/
+scratch/
+Orbit.html
+Orbit.zip
+/*.png
+.vercel/
+.env*
